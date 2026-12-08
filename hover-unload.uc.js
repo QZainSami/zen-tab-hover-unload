@@ -25,7 +25,7 @@
       -moz-appearance: none !important;
       appearance: none !important;
     }
-    .tabbrowser-tab:hover:not([pending]):not([discarded]):not([busy]):not([zen-essential]) .hover-unload-button,
+    .tabbrowser-tab:hover:not([pending]):not([discarded]):not([busy]) .hover-unload-button,
     .hover-unload-button:focus-visible {
       display: inline-flex !important;
     }
@@ -35,6 +35,24 @@
     }
     .hover-unload-button:active {
       background: var(--toolbarbutton-active-background, color-mix(in srgb, currentColor 22%, transparent)) !important;
+    }
+    .tabbrowser-tab:is([pinned], [zen-essential]) .tab-content {
+      position: relative !important;
+    }
+    .tabbrowser-tab:is([pinned], [zen-essential]) .hover-unload-button {
+      position: absolute !important;
+      top: 50% !important;
+      left: 50% !important;
+      transform: translate(-50%, -50%) !important;
+      margin: 0 !important;
+      z-index: 5 !important;
+      background: var(--toolbar-bgcolor, #2b2b30) !important;
+      opacity: 0.95 !important;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45) !important;
+    }
+    .tabbrowser-tab:is([pinned], [zen-essential]) .hover-unload-button:hover {
+      opacity: 1 !important;
+      background: color-mix(in srgb, var(--toolbar-bgcolor, #2b2b30), white 18%) !important;
     }
     .hover-unload-button svg {
       width: 14px !important;

@@ -8,7 +8,7 @@ A lightweight [Sine](https://github.com/CosmoCreeper/Sine) JavaScript mod for **
 
 - **One-click unload on hover:** Uses Zen/Firefox's native `gBrowser.explicitUnloadTabs([tab])` to free memory without closing the tab.
 - **Preserves native audio/mute controls:** Placed on the right next to the close (`×`) button so the favicon and mute/audio toggle on the left are never blocked.
-- **Clean, native look:** Matches Zen's tab button styling with a crisp SVG power icon and hides automatically on unloaded (`pending`/`discarded`), loading (`busy`), and `[zen-essential]` tabs.
+- **Clean, native look:** Matches Zen's tab button styling with a crisp SVG power icon, centers cleanly on Essentials and pinned/Space tiles, and hides automatically on unloaded (`pending`/`discarded`) or loading (`busy`) tabs.
 - **Cross-platform:** Works on **Windows** and **Linux** (including Arch/CachyOS native packages and Flatpak).
 
 ## Requirements
