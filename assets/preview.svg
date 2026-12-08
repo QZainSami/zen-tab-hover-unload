@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" width="680" height="280" role="img" aria-label="Hover Unload preview in Zen Browser sidebar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#111114"/>
+    </linearGradient>
+    <linearGradient id="textFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f4f4f5"/>
+      <stop offset="82%" stop-color="#f4f4f5"/>
+      <stop offset="100%" stop-color="#f4f4f5" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Outer background -->
+  <rect width="680" height="280" rx="14" fill="url(#bg)"/>
+
+  <!-- Zen Sidebar Card -->
+  <g filter="url(#shadow)">
+    <rect x="28" y="24" width="276" height="232" rx="12" fill="#202024" stroke="#303036" stroke-width="1"/>
+  </g>
+
+  <!-- + New Tab -->
+  <g transform="translate(44, 44)" fill="#a1a1aa">
+    <path d="M8 3.5v9M3.5 8h9" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="26" y="12.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="500">New Tab</text>
+  </g>
+
+  <!-- Hovered Tab (Playing Audio + Hover Unload + Close) -->
+  <g transform="translate(38, 76)">
+    <rect width="256" height="38" rx="8" fill="#2d2d33" stroke="#3f3f46" stroke-width="1"/>
+
+    <!-- Native Audio / Mute Button on Left -->
+    <g transform="translate(10, 11)" fill="none" stroke="#e4e4e7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2.5 6.2h2.6l3.4-3v9.6l-3.4-3H2.5z" fill="#e4e4e7"/>
+      <path d="M11.2 5.4a3.4 3.4 0 0 1 0 5.2"/>
+      <path d="M13.3 3.6a6 6 0 0 1 0 8.8"/>
+    </g>
+
+    <!-- Tab Title -->
+    <text x="36" y="23.5" fill="url(#textFade)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="500">Lofi Hip Hop Radio</text>
+
+    <!-- Hover Unload Button (highlighted) -->
+    <g transform="translate(196, 7)">
+      <rect width="24" height="24" rx="5" fill="#ffffff" fill-opacity="0.16" stroke="#60a5fa" stroke-width="1.2"/>
+      <g transform="translate(5, 5)" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round">
+        <line x1="7" y1="1.8" x2="7" y2="6.8"/>
+        <path d="M4.4 3.6 A 4.4 4.4 0 1 0 9.6 3.6"/>
+      </g>
+    </g>
+
+    <!-- Native Close Button (x) -->
+    <g transform="translate(222, 7)">
+      <rect width="24" height="24" rx="5" fill="transparent"/>
+      <path d="M8.5 8.5l7 7M15.5 8.5l-7 7" stroke="#d4d4d8" stroke-width="1.5" stroke-linecap="round" opacity="0.8"/>
+    </g>
+  </g>
+
+  <!-- Normal Loaded Tab -->
+  <g transform="translate(38, 124)">
+    <!-- Globe icon -->
+    <g transform="translate(10, 10)" fill="none" stroke="#a1a1aa" stroke-width="1.4">
+      <circle cx="8" cy="8" r="6"/>
+      <ellipse cx="8" cy="8" rx="2.8" ry="6"/>
+      <line x1="2.2" y1="8" x2="13.8" y2="8"/>
+    </g>
+    <text x="36" y="22.5" fill="#d4d4d8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5">Documentation - MDN</text>
+  </g>
+
+  <!-- Unloaded (Dimmed) Tab -->
+  <g transform="translate(38, 166)" opacity="0.45">
+    <g transform="translate(10, 10)" fill="none" stroke="#a1a1aa" stroke-width="1.4" stroke-linejoin="round">
+      <rect x="2.5" y="2.5" width="11" height="11" rx="2.5"/>
+      <path d="M5.5 6.5h5M5.5 9.5h3.5" stroke-linecap="round"/>
+    </g>
+    <text x="36" y="22.5" fill="#a1a1aa" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5">GitHub - Dashboard</text>
+  </g>
+
+  <!-- Unloaded (Dimmed) Tab 2 -->
+  <g transform="translate(38, 206)" opacity="0.45">
+    <g transform="translate(10, 10)" fill="none" stroke="#a1a1aa" stroke-width="1.4">
+      <polygon points="6,4.5 12.5,8 6,11.5" stroke-linejoin="round"/>
+    </g>
+    <text x="36" y="22.5" fill="#a1a1aa" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5">Watch Later - Videos</text>
+  </g>
+
+  <!-- Right-side Callouts -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+    <!-- Title -->
+    <text x="340" y="54" fill="#fafafa" font-size="18" font-weight="700">Hover Unload for Zen</text>
+    <text x="340" y="75" fill="#a1a1aa" font-size="12.5">One-click tab unloading right beside the close button</text>
+
+    <!-- Callout 1: Hover Unload button -->
+    <path d="M246 108 L246 120 L338 120" fill="none" stroke="#60a5fa" stroke-width="1.4" stroke-dasharray="3 3"/>
+    <circle cx="246" cy="108" r="2.8" fill="#60a5fa"/>
+    <rect x="340" y="98" width="310" height="44" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-opacity="0.5"/>
+    <text x="354" y="117" fill="#93c5fd" font-size="12.5" font-weight="600">Unload Button (on hover)</text>
+    <text x="354" y="133" fill="#cbd5e1" font-size="11.5">Appears next to × on loaded tabs to free RAM instantly</text>
+
+    <!-- Callout 2: Audio button untouched -->
+    <rect x="340" y="156" width="310" height="44" rx="8" fill="#202024" stroke="#303036"/>
+    <text x="354" y="175" fill="#e4e4e7" font-size="12.5" font-weight="600">Audio / Mute Icon Untouched</text>
+    <text x="354" y="191" fill="#a1a1aa" font-size="11.5">Left-side favicon and mute toggle work normally</text>
+
+    <!-- Callout 3: Unloaded state -->
+    <rect x="340" y="214" width="310" height="42" rx="8" fill="#202024" stroke="#303036"/>
+    <text x="354" y="233" fill="#e4e4e7" font-size="12.5" font-weight="600">Auto-hides When Unloaded</text>
+    <text x="354" y="248" fill="#a1a1aa" font-size="11.5">Only shows on active/loaded tabs (skips Essentials)</text>
+  </g>
+</svg>

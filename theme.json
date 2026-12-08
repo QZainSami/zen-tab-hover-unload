@@ -1,0 +1,15 @@
+{
+  "id": "local-hover-unload",
+  "name": "Hover Unload (local prototype)",
+  "description": "Shows an unload button next to the tab close button on hover.",
+  "version": "0.1.0",
+  "enabled": true,
+  "no-updates": true,
+  "js": true,
+  "scripts": {
+    "hover-unload.uc.js": {
+      "name": "Hover Unload",
+      "include": ["chrome://browser/content/browser.xhtml"]
+    }
+  }
+}
